@@ -1,0 +1,97 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: black;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container principal */
+#divCalculo {
+    width: 40%;
+    background-color: white;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Resultado */
+#divResultado {
+    width: 100%;
+    border-top: 2px dashed rgb(3, 214, 3);
+    padding-top: 15px;
+    margin-top: 20px;
+}
+
+/* Valores */
+#divValores {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+}
+
+/* Texto */
+p {
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+    color: black;
+}
+
+/* Labels */
+label {
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 6px;
+}
+
+/* Imagens */
+#imgFormula, #imgtriangulo {
+    border: 2px dashed rgb(3, 214, 3);
+    padding: 8px;
+    border-radius: 8px;
+    margin: 15px auto;
+    display: block;
+    max-width: 80%;
+}
+
+/* Inputs */
+input {
+    border-radius: 5px;
+    width: 80%;
+    padding: 10px;
+    border: 2px solid rgb(3, 214, 3);
+    margin-bottom: 12px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus {
+    border-color: #00aaff;
+    box-shadow: 0 0 8px #00aaff55;
+    outline: none;
+}
+
+/* Botões */
+button {
+    color: white;
+    border-radius: 6px;
+    background: rgb(3, 214, 3);
+    border: none;
+    padding: 12px;
+    width: 45%;
+    margin: 15px auto;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    display: block;
+}
+
+button:hover {
+    background: black;
+    transform: scale(1.05);
+}

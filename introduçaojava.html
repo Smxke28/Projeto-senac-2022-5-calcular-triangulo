@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <script src="triangulo.js"></script>
+    <link rel="stylesheet" href="triangulo.css">
+    <title>Cálculo Triângulo</title>
+</head>
+<body>
+    <p id="pCabecalho">Calcular Área do Triângulo</p>
+    <div id="divCalculo">
+        <form action="#" onsubmit="verificarValor(); return false;">
+            <div id="divValores">
+                <label id="labelBase" for="inputBase">Base</label>
+                <input id="inputBase" type="number" placeholder="metros" min="1" required>
+
+                <label id="labelAltura" for="inputAltura">Altura</label>
+                <input id="inputAltura" type="number" placeholder="metros" min="1" required>
+            </div>
+
+            <img id="imgFormula" src="formulatriangulo.jpg" alt="Fórmula do Triângulo">
+            <img id="imgtriangulo" src="imgtriangulo.png" alt="Triângulo">
+
+            <button type="submit" id="botaoCalcular">Calcular Área</button>
+
+            <div id="divResultado">
+                <label id="labelResultado">Resultado</label>
+                <input id="inputResultado" disabled>
+            </div>
+        </form>      
+    </div>
+</body>
+</html>
